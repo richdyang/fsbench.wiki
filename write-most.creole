@@ -1,0 +1,22 @@
+gluster
+writemost
+5
+[thread: 12
+total size: 41943645, total files: 38942, time elapsed: 1358 s, 1358082 ms, 1358082504 μs, 1358082504355 ns
+write/s: 28 ops, throughout: 30886 mb/s, mean write time: 34 ms/op
+, thread: 11
+total size: 41944756, total files: 38929, time elapsed: 1362 s, 1362531 ms, 1362531748 μs, 1362531748148 ns
+write/s: 28 ops, throughout: 30796 mb/s, mean write time: 35 ms/op
+, thread: 9
+total size: 41943401, total files: 39014, time elapsed: 1386 s, 1386398 ms, 1386398401 μs, 1386398401703 ns
+write/s: 28 ops, throughout: 30262 mb/s, mean write time: 35 ms/op
+, thread: 10
+total size: 41943948, total files: 39247, time elapsed: 1387 s, 1387622 ms, 1387622583 μs, 1387622583687 ns
+write/s: 28 ops, throughout: 30240 mb/s, mean write time: 35 ms/op
+, thread: 13
+total size: 41943547, total files: 39186, time elapsed: 1387 s, 1387999 ms, 1387999097 μs, 1387999097369 ns
+write/s: 28 ops, throughout: 30240 mb/s, mean write time: 35 ms/op
+]
+thread: 0
+total size: 209719297, total files: 195318, time elapsed: 6880 s, 6882632 ms, 6882634333 μs, 6882634335262 ns
+write/s: 28 ops, throughout: 30482 mb/s, mean write time: 35 ms/op
